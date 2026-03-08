@@ -1,5 +1,5 @@
 # DEET × Skill Gap — Integrated System
-### Problem #67 (Resume → DEET) + Problem #74 (AI Skill Gap)
+### (Resume → DEET) + (AI Skill Gap)
 
 ---
 
